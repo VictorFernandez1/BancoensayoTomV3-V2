@@ -221,6 +221,13 @@ chmod +x start_server.sh   # first time only
 ./start_server.sh
 ```
 
+If bluetooth doesn't work, run the following commands with `sudo` (Linux only):
+```bash
+sudo rfkill block bluetooth
+sudo rfkill unblock bluetooth
+sudo systemctl restart bluetooth
+```
+
 Same automatic steps as above.
 
 ### Manual start (any OS, with venv already activated)
